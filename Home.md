@@ -1,1 +1,2 @@
-Welcome to the StudyJava9 wiki!
+このプロジェクトは、西本がJava9を自習するためのものです。
+このWikiは、その自習の成果です。
